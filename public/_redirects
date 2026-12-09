@@ -4,3 +4,5 @@
 /thoughts/sun-set-match    /thoughts/sun-set-matcha    301
 # Kwithu case study pulled 12 Nov 2026; send anyone with the link to the index
 /experiments/kwithu-kitchen    /experiments    302
+# Wrapped always points at the latest year
+/wrapped    /wrapped/2026    302

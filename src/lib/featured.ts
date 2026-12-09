@@ -20,10 +20,10 @@ export type Featured = {
 };
 
 export const featured: Featured | null = {
-  id: 'one-of-two',
-  kicker: 'Latest',
-  title: 'One of Two',
-  blurb: 'A year of firsts, one nomination, and the camera I actually had.',
-  href: '/thoughts/one-of-two',
+  id: 'wrapped-2026',
+  kicker: 'New',
+  title: '2026 Wrapped',
+  blurb: 'A year of firsts, in numbers and in pictures.',
+  href: '/wrapped/2026',
   image: '/media/amaryllis/gallery/9485.jpg'
 };

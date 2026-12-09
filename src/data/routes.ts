@@ -5,6 +5,7 @@
 
 import { thoughtItems, issueNo, issueMonth } from './thoughts';
 import { contents } from './contents';
+import { WRAPPED } from './wrapped';
 import { archiveItems } from './experiments';
 import { works } from './presence';
 import { SITE, SITE_NAME, DEFAULT_TITLE, DEFAULT_DESCRIPTION, DEFAULT_IMAGE, PERSON } from './site';
@@ -193,6 +194,48 @@ export function buildRoutes(): Route[] {
       ].join('\n')
     ),
     jsonLd: [crumbs([{ name: 'Home', path: '/' }, { name: 'Index', path: '/contents' }])]
+  });
+
+  routes.push({
+    path: WRAPPED.path,
+    title: titled(WRAPPED.title),
+    description: WRAPPED.description,
+    image: abs(`/media/share/wrapped-${WRAPPED.year}.jpg`),
+    lastmod: '2026-12-09',
+    priority: '0.8',
+    html: shell(
+      [
+        sectionLabel('Wrapped'),
+        h1(`${WRAPPED.year} Wrapped`),
+        `<p class="text-lg font-light leading-relaxed opacity-80 mb-10">${esc(WRAPPED.intro)}</p>`,
+        `<h2>A year of firsts</h2><ul>${WRAPPED.firsts.map(f => `<li>${esc(f.label)} ${esc(f.text)}</li>`).join('')}</ul>`,
+        `<h2>The year in numbers</h2><ul>${WRAPPED.numbers.map(n => `<li><strong>${n.n.toLocaleString('en-GB')}${n.suffix}</strong> ${esc(n.label)}. ${esc(n.note)}</li>`).join('')}</ul>`,
+        `<h2>The ones that travelled</h2><ul>${WRAPPED.reach.map(r => `<li><strong>${r.n.toLocaleString('en-GB')}</strong> ${esc(r.label)}. ${esc(r.note)}</li>`).join('')}</ul>`,
+        `<h2>The glove</h2><p>${esc(WRAPPED.glove.text)}</p><ul>${WRAPPED.glove.moves.map(m => `<li>${esc(m)}</li>`).join('')}</ul><p><a href="${WRAPPED.glove.link.to}">${esc(WRAPPED.glove.link.label)}</a></p>`,
+        `<h2>The 2026 awards</h2><ul>${WRAPPED.awards.map(a => `<li><a href="${a.to}">${esc(a.kicker)}: ${esc(a.title)}</a>. ${esc(a.text)}</li>`).join('')}</ul>`,
+        `<h2>Month by month</h2><dl>${WRAPPED.months.map(m => `<dt>${esc(m.m)}</dt><dd>${esc(m.text)}</dd>`).join('')}</dl>`,
+        `<h2>The nomination</h2><p>${esc(WRAPPED.nomination.text)} ${esc(WRAPPED.nomination.quote)}</p><p><a href="${WRAPPED.nomination.link.to}">${esc(WRAPPED.nomination.link.label)}</a></p>`,
+        `<h2>Giving back</h2><p>${esc(WRAPPED.giving.text)}</p><p><a href="${WRAPPED.giving.link.to}">${esc(WRAPPED.giving.link.label)}</a></p>`,
+        `<h2>The people who said yes</h2><p>${WRAPPED.people.map(esc).join(' · ')}</p>`,
+        `<p>${esc(WRAPPED.closer)} ${esc(WRAPPED.signoff)}</p>`
+      ].join('\n')
+    ),
+    jsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        mainEntityOfPage: abs(WRAPPED.path),
+        headline: `${WRAPPED.year} Wrapped`,
+        description: WRAPPED.description,
+        image: [abs(`/media/share/wrapped-${WRAPPED.year}.jpg`), abs(WRAPPED.cover)],
+        datePublished: '2026-12-09',
+        dateModified: '2026-12-09',
+        author: { '@id': `${SITE}/#person` },
+        publisher: { '@id': `${SITE}/#person` },
+        inLanguage: 'en'
+      },
+      crumbs([{ name: 'Home', path: '/' }, { name: `${WRAPPED.year} Wrapped`, path: WRAPPED.path }])
+    ]
   });
 
   // ---------- Thoughts ----------

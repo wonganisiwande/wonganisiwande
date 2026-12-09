@@ -15,6 +15,7 @@ import Thoughts from './pages/Thoughts';
 import Essence from './pages/Essence';
 import Contact from './pages/Contact';
 import Contents from './pages/Contents';
+import Wrapped from './pages/Wrapped';
 import NotFound from './pages/NotFound';
 
 // Reset scroll to the top when the section changes (not when opening an article,
@@ -46,6 +47,7 @@ export default function App() {
               <Route path="/essence" element={<Essence />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/contents" element={<Contents />} />
+              <Route path="/wrapped/2026" element={<Wrapped />} />
               {/* Anything else. Direct loads of unknown URLs get dist/404.html from
                   Netlify with a real 404; this covers in-app navigation to a bad link. */}
               <Route path="*" element={<NotFound />} />
