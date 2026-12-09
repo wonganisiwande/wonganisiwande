@@ -26,7 +26,7 @@ export const WRAPPED = {
     { n: 5000, suffix: '+', label: 'words written', note: 'Most of them about clothes, some of them about why.' },
     { n: 150, suffix: '+', label: 'photographs', note: 'Across the shoots on this site, most of them with Keong Kadango.' },
     { n: 7, suffix: '', label: 'films directed', note: 'Five on this site, plus a documentary and a fundraiser promo for Road to Relief.' },
-    { n: 22, suffix: '', label: 'looks styled', note: 'Five at Amaryllis, nine for Vieille Monnaie, five for the Blantyre Open and three pairs of Sambas.' },
+    { n: 22, suffix: '', label: 'looks styled', note: 'Five at Amaryllis, nine for Vieille Monnaie, five for the Blantyre Open and one pair of Sambas worn three ways.' },
     { n: 20, suffix: '', label: 'collaborators credited', note: 'By name, every time.' }
   ],
 
