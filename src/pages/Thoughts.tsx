@@ -118,7 +118,32 @@ function ArticleReader({ article, onClose }: { article: Thought; onClose: () => 
               // A body line prefixed with "## " is a section heading. Used by the
               // lookbooks, which break into a run of individual looks. Champagne,
               // small and tracked, so it marks the break without shouting.
-              para.startsWith('## ') ? (
+              // A body line "img: a.jpg | b.jpg" is a row of photos inside the
+              // text, so a lookbook can put each look beside its own frames.
+              // One photo runs full width; two or three sit side by side.
+              para.startsWith('img: ') ? (
+                <div
+                  key={i}
+                  className={`grid gap-3 md:gap-4 ${
+                    para.slice(5).split('|').length === 1 ? 'grid-cols-1' : para.slice(5).split('|').length === 2 ? 'grid-cols-2' : 'grid-cols-3'
+                  }`}
+                >
+                  {para.slice(5).split('|').map(src => src.trim()).map(src => (
+                    <button
+                      key={src}
+                      onClick={() => setZoom(src)}
+                      className="block w-full overflow-hidden bg-brand-ink/5 cursor-zoom-in group/ph"
+                    >
+                      <img
+                        src={src}
+                        loading="lazy"
+                        alt=""
+                        className="w-full h-full object-cover opacity-95 group-hover/ph:opacity-100 group-hover/ph:scale-[1.03] transition-all duration-700 ease-out"
+                      />
+                    </button>
+                  ))}
+                </div>
+              ) : para.startsWith('## ') ? (
                 <h2
                   key={i}
                   className="text-[11px] uppercase tracking-[0.3em] font-semibold text-brand-accent pt-6"

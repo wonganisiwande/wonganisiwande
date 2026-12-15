@@ -354,6 +354,68 @@ export const thoughtItems: Thought[] = [
       "I was lucky to work on my personal brand alongside a lot of big brands like Enkosi, FDH and Kwithu Kitchen. I was so proud of this work that it easily landed me as one of two contenders, and I am forever grateful that I took the camera on my then iPhone X seriously. Not the camera I wanted, but the camera I had.",
       "This nomination in itself has opened doors for me, and you can expect a lot more greatness going forward."
     ]
+  },
+  {
+    id: 10,
+    slug: 'sunday-soiree-homecoming-lookbook',
+    published: '2026-12-15',
+    title: "Sunday Soirée Homecoming Lookbook by Wongani Siwande",
+    verdict: "True taste lives right in your wardrobe.",
+    category: "Essays",
+    description: "Four looks for the Sunday Soirée homecoming, shot by Keong Kadango at The Palazzo. One wardrobe, styled several ways, and a few frames that aura farmed too much not to be featured.",
+    credit: "Photography by Keong Kadango",
+    cover: '/media/homecoming/blue-01.jpg',
+    coverKind: 'photo',
+    credits: [
+      { role: 'Creative Direction & Wardrobe', name: 'Wongani Siwande' },
+      { role: 'Photography', name: 'Keong Kadango' },
+      { role: 'Location', name: 'The Palazzo' },
+      { role: 'White Tee, Sunday White', name: 'Miizu by Lille' },
+      { role: 'For', name: 'Sunday Soirée' }
+    ],
+    body: [
+      "A note from the taste director: true taste lives right in your wardrobe, and nothing says confidence like something you can style and wear several ways and look different each time. Never be afraid to experiment. The sauce is in how the look shows up in real life.",
+      "## Look 01 · Blue on Blue",
+      "img: /media/homecoming/blue-01.jpg",
+      "Inspired by a guy you’d see on Pinterest walking around town, stylish as ever. Blue jeans, a blue shirt, a burgundy scarf, burgundy loafers, glasses, white socks, a watch and a copy of my Ahead of the Times paper.",
+      "img: /media/homecoming/blue-02.jpg | /media/homecoming/blue-04.jpg",
+      "img: /media/homecoming/blue-05.jpg | /media/homecoming/blue-06.jpg | /media/homecoming/blue-07.jpg",
+      "img: /media/homecoming/blue-08.jpg | /media/homecoming/blue-03.jpg",
+      "## Look 02 · Sunday White",
+      "img: /media/homecoming/white-01.jpg",
+      "A take on white on white with style, for the beach, on vacation and anywhere else you like to unwind, which is what this homecoming is all about. White trousers, a white tee from Miizu by Lille, a burgundy sweater, Sambas, glasses, white socks and a copy of my paper.",
+      "img: /media/homecoming/white-02.jpg | /media/homecoming/white-03.jpg",
+      "img: /media/homecoming/white-macro-knot.jpg | /media/homecoming/white-04.jpg | /media/homecoming/white-macro-hem.jpg",
+      "img: /media/homecoming/white-05.jpg | /media/homecoming/white-06.jpg",
+      "## Look 03 · Merlot and Cream",
+      "img: /media/homecoming/merlot-01.jpg",
+      "Your casual soirée goer who knows what timeless style is, a mix of the simple with the confidence of the learned. A burgundy shirt, cream trousers, a burgundy scarf and burgundy loafers.",
+      "img: /media/homecoming/merlot-02.jpg | /media/homecoming/merlot-03.jpg",
+      "img: /media/homecoming/merlot-macro-watch.jpg | /media/homecoming/merlot-macro-hands.jpg | /media/homecoming/merlot-08.jpg",
+      "img: /media/homecoming/merlot-04.jpg | /media/homecoming/merlot-07.jpg",
+      "img: /media/homecoming/merlot-05.jpg | /media/homecoming/merlot-06.jpg",
+      "## Look 04 · Navy Hour",
+      "img: /media/homecoming/navy-01.jpg",
+      "Cowboys living a city life. A light knit sweater and camel Chelsea boots are the complementing stars of the fit, with the sweater tucked in for that extra flair (please regard this as my formal notice of intention to learn horse riding this coming year). Navy trousers, a navy sweater, camel boots, glasses, a watch and a copy of my paper.",
+      "img: /media/homecoming/navy-02.jpg | /media/homecoming/navy-06.jpg",
+      "img: /media/homecoming/navy-macro-boots.jpg | /media/homecoming/navy-04.jpg | /media/homecoming/navy-macro-zip.jpg",
+      "img: /media/homecoming/navy-03.jpg | /media/homecoming/navy-07.jpg",
+      "img: /media/homecoming/navy-05.jpg | /media/homecoming/navy-08.jpg",
+      "## And the rest",
+      "The rest aura farmed too much not to be featured."
+    ],
+    media: [
+      { type: 'image', src: '/media/homecoming/rest-01.jpg' },
+      { type: 'image', src: '/media/homecoming/rest-02.jpg' },
+      { type: 'image', src: '/media/homecoming/rest-03.jpg' },
+      { type: 'image', src: '/media/homecoming/rest-04.jpg' },
+      { type: 'image', src: '/media/homecoming/rest-05.jpg' },
+      { type: 'image', src: '/media/homecoming/rest-06.jpg' },
+      { type: 'image', src: '/media/homecoming/rest-07.jpg' },
+      { type: 'image', src: '/media/homecoming/rest-08.jpg' },
+      { type: 'image', src: '/media/homecoming/blue-09.jpg' },
+      { type: 'image', src: '/media/homecoming/navy-09.jpg' }
+    ]
   }
 ];
 

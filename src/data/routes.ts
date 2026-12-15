@@ -33,7 +33,9 @@ const titled = (t: string) => `${t} | ${SITE_NAME}`;
 const paragraphs = (body: string[]) =>
   body
     .map(p =>
-      p.startsWith('## ')
+      p.startsWith('img: ')
+        ? `<div class="grid gap-3">${p.slice(5).split('|').map(s => `<img src="${esc(s.trim())}" alt="" loading="lazy" class="w-full h-auto" />`).join('')}</div>`
+        : p.startsWith('## ')
         ? `<h2 class="text-[11px] uppercase tracking-[0.3em] font-semibold text-brand-accent pt-6">${esc(p.slice(3))}</h2>`
         : `<p class="text-lg font-light leading-relaxed opacity-80">${esc(p)}</p>`
     )

@@ -20,10 +20,10 @@ export type Featured = {
 };
 
 export const featured: Featured | null = {
-  id: 'wrapped-2026',
-  kicker: 'New',
-  title: '2026 Wrapped',
-  blurb: 'A year of firsts, in numbers and in pictures.',
-  href: '/wrapped/2026',
-  image: '/media/amaryllis/gallery/9485.jpg'
+  id: 'homecoming-lookbook',
+  kicker: 'Latest',
+  title: 'Sunday Soirée Homecoming Lookbook',
+  blurb: 'Four looks, one wardrobe, and a copy of my paper.',
+  href: '/thoughts/sunday-soiree-homecoming-lookbook',
+  image: '/media/homecoming/blue-01.jpg'
 };

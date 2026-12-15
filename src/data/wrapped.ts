@@ -22,12 +22,12 @@ export const WRAPPED = {
   ],
 
   numbers: [
-    { n: 26, suffix: '', label: 'pieces published on this site', note: 'Essays, case studies, galleries and films.' },
+    { n: 27, suffix: '', label: 'pieces published on this site', note: 'Essays, case studies, galleries and films.' },
     { n: 5000, suffix: '+', label: 'words written', note: 'Most of them about clothes, some of them about why.' },
-    { n: 150, suffix: '+', label: 'photographs', note: 'Across the shoots on this site, most of them with Keong Kadango.' },
+    { n: 200, suffix: '+', label: 'photographs', note: 'Across the shoots on this site, most of them with Keong Kadango.' },
     { n: 7, suffix: '', label: 'films directed', note: 'Five on this site, plus a documentary and a fundraiser promo for Road to Relief.' },
-    { n: 22, suffix: '', label: 'looks styled', note: 'Five at Amaryllis, nine for Vieille Monnaie, five for the Blantyre Open and one pair of Sambas worn three ways.' },
-    { n: 20, suffix: '', label: 'collaborators credited', note: 'By name, every time.' }
+    { n: 26, suffix: '', label: 'looks styled', note: 'Five at Amaryllis, nine for Vieille Monnaie, five for the Blantyre Open, four for the Homecoming and one pair of Sambas worn three ways.' },
+    { n: 22, suffix: '', label: 'collaborators credited', note: 'By name, every time.' }
   ],
 
   reach: [
@@ -89,7 +89,7 @@ export const WRAPPED = {
     { m: 'August', text: 'Glove of the Town, the essay. Then my lookbook for Sunday Soirée’s Vieille Monnaie edition.' },
     { m: 'October', text: 'Sun, Set, Matcha: five looks for the Blantyre Open, made with The Stitchroom.' },
     { m: 'November', text: 'Nominated by the Institute of Marketing in Malawi. Memona Pharmacy, MLKY Bar and Road to Relief go up.' },
-    { m: 'December', text: 'This page. Thank you for reading it.' }
+    { m: 'December', text: 'The Sunday Soirée Homecoming lookbook, four looks at The Palazzo with Keong Kadango. And this page. Thank you for reading it.' }
   ],
 
   nomination: {
@@ -112,7 +112,7 @@ export const WRAPPED = {
     'Keong Kadango', 'Tyra Sabadia', 'Zizi Kalua, HookedByZie', 'Collins Chisenge', 'Tikonze Apapa',
     'Tasleema Mlomba, Ruva Flowerhouse', 'Sam from Ruva', 'Grace & Hustle Thrift Shop', 'Karen Lombe',
     'Flossy Kapoloma', 'Joe’s Café', 'The Stitchroom', 'Polycarp Films', 'Watch Galore', 'Glasshouse gallery',
-    'Sunday Soirée', 'MLKY Bar', 'Amaryllis Residences', 'Memona Pharmacy', 'Road to Relief'
+    'Sunday Soirée', 'The Palazzo', 'Miizu by Lille', 'MLKY Bar', 'Amaryllis Residences', 'Memona Pharmacy', 'Road to Relief'
   ],
   peopleLine: 'I’m grateful every single time people say yes to something that only existed in my head.',
 
