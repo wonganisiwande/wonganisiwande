@@ -25,5 +25,5 @@ export const featured: Featured | null = {
   title: 'Sunday Soirée Homecoming Lookbook',
   blurb: 'Four looks, one wardrobe, and a copy of my paper.',
   href: '/thoughts/sunday-soiree-homecoming-lookbook',
-  image: '/media/homecoming/blue-01.jpg'
+  image: '/media/homecoming/cover.jpg'
 };
