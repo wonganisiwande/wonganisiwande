@@ -132,7 +132,9 @@ function ArticleReader({ article, onClose }: { article: Thought; onClose: () => 
                     <button
                       key={src}
                       onClick={() => setZoom(src)}
-                      className="block w-full overflow-hidden bg-brand-ink/5 cursor-zoom-in group/ph"
+                      className={`block w-full overflow-hidden bg-brand-ink/5 cursor-zoom-in group/ph ${
+                        para.slice(5).split('|').length > 1 ? 'aspect-[3/4]' : ''
+                      }`}
                     >
                       <img
                         src={src}
