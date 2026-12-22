@@ -5,7 +5,7 @@ import { ArrowRight, Plus } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import Logo from '../components/Logo';
 import Snow from '../components/Snow';
-import { isChristmas, seasonGreeting } from '../lib/season';
+import { isChristmas } from '../lib/season';
 import Parallax from '../components/Parallax';
 import BrandLoop from '../components/BrandLoop';
 import TheEdit from '../components/TheEdit';
@@ -164,16 +164,6 @@ export default function Home() {
                 className="h-px w-32 bg-brand-accent opacity-50 origin-center"
                 style={{ willChange: 'transform' }}
               />
-              {isChristmas() && (
-                <motion.p
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  transition={{ duration: 1, delay: 0.8 }}
-                  className="mt-6 font-serif italic text-xl text-brand-ink"
-                >
-                  {seasonGreeting()}
-                </motion.p>
-              )}
             </motion.div>
           </motion.div>
         )}
