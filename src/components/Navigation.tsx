@@ -6,6 +6,8 @@ import { createPortal } from 'react-dom';
 import { useTheme } from './ThemeContext';
 import { useScrollLock } from '../lib/useScrollLock';
 import Logo from './Logo';
+import Snow from './Snow';
+import { isChristmas } from '../lib/season';
 
 const navItems = [
   { name: 'Presence', path: '/presence', icon: User },
@@ -134,7 +136,17 @@ export default function Navigation() {
             transition={{ duration: 0.4 }}
             className="fixed inset-0 bg-brand-bg md:hidden flex flex-col justify-center overflow-y-auto px-10 py-24 z-[60]"
           >
-            <ul className="space-y-6 md:space-y-8">
+            {isChristmas() && <Snow count={16} />}
+            {/* This overlay covers the nav, so it carries its own logo and close button. */}
+            <div className="absolute top-0 inset-x-0 px-6 py-6 flex justify-between items-center">
+              <NavLink to="/" onClick={() => setIsMenuOpen(false)} aria-label="Wongani Siwande Home">
+                <Logo size={36} className="text-brand-ink" />
+              </NavLink>
+              <button onClick={() => setIsMenuOpen(false)} aria-label="Close menu" className="p-2 -mr-2">
+                <X size={24} strokeWidth={1.2} />
+              </button>
+            </div>
+            <ul className="relative space-y-6 md:space-y-8">
               {navItems.map((item, idx) => (
                 <motion.li 
                   key={item.name}

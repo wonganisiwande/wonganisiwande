@@ -72,7 +72,7 @@ export const denimGallery = [
 
 // MLKY Bar, Three Rounds. Episode one of the series, the phase three reveal.
 // 0443 is the hero and stays out of the grid.
-// Kaleki Blends, the December campaign. Photography Keong Kadango.
+// Parfum by Kaleki, the December campaign. Photography Keong Kadango.
 export const kalekiGallery = [
   '01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32', '33', '34'
 ].map(n => `/media/kaleki/${n}.jpg`);
@@ -209,13 +209,13 @@ export const works: Work[] = [
     id: 9,
     slug: 'kaleki-this-december',
     published: '2026-12-22',
-    title: 'Kaleki Blends, This December',
+    title: 'Parfum by Kaleki, This December',
     category: 'Sightlines',
     kind: 'gallery',
     hero: '/media/kaleki/03.jpg',
-    roles: 'Kaleki Blends · Creative Direction · Photography Keong Kadango',
+    roles: 'Parfum by Kaleki · Creative Direction · Photography Keong Kadango',
     verdict: "So they know you’ve arrived.",
-    description: "Fragrance for the festive season. The whole range, the Parfum by Kaleki bottles, the body mists and the oils, in hands, on skin, in a bag on the way out and hanging from a rear-view mirror.",
+    description: "Fragrance for the festive season. The whole range, the perfumes, the body mists and the oils, in hands, on skin, in a bag on the way out and hanging from a rear-view mirror.",
     size: 'large',
     gallery: kalekiGallery
   },

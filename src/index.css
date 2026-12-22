@@ -50,6 +50,7 @@
   --ink: #0A0A0A;     /* Ink */
   --muted: #8A8276;   /* Stone */
   --accent: #B08D57;  /* Champagne */
+  --hat: #7A1E2B;     /* Merlot, Christmas only */
 }
 
 .dark {
@@ -57,6 +58,7 @@
   --ink: #F6F3EE;     /* Bone */
   --muted: #8A8276;   /* Stone reads on both grounds */
   --accent: #B08D57;
+  --hat: #A32638;
 }
 
 @theme {
@@ -108,3 +110,23 @@
 
 /* Phones flash a translucent blue box on tap; on Ink it reads as purple. */
 html { -webkit-tap-highlight-color: transparent; }
+
+/* Snow (components/Snow.tsx), 1 December to 6 January. Stone on Bone, Bone on
+   Ink, so it shows in both themes. */
+.snowflake {
+  position: absolute;
+  top: 0;
+  display: block;
+  color: var(--muted);
+  opacity: 0.55;
+  transform: translate3d(0, -10vh, 0);
+  animation: snowfall linear infinite;
+}
+.dark .snowflake { color: var(--ink); }
+@keyframes snowfall {
+  from { transform: translate3d(0, -10vh, 0) rotate(0deg); }
+  to { transform: translate3d(var(--drift), 110vh, 0) rotate(160deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .snowflake { display: none; }
+}

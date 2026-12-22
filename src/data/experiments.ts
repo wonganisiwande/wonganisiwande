@@ -178,13 +178,13 @@ export const archiveItems: Archive[] = [
     id: 10,
     slug: 'kaleki-this-december',
     published: '2026-12-22',
-    title: "Kaleki Blends: This December",
+    title: "Parfum by Kaleki: This December",
     verdict: "So they know you’ve arrived.",
     category: "Collaborations",
-    description: "A festive fragrance campaign for Kaleki Blends, the Malawian house that makes its own blends and will refill any bottle, designer ones included.",
+    description: "A festive fragrance campaign for Parfum by Kaleki, the Malawian house that makes its own blends and will refill any bottle, designer ones included.",
     body: [
-      "Kaleki Blends makes its own fragrance blends, and will refill any bottle, designer ones included. For December the line was simple: so they know you’ve arrived. Fragrance for the festive season.",
-      "I did the creative direction. The campaign ran in two halves: a shoot with Keong Kadango covering the whole range, the Parfum by Kaleki bottles, the body mists and the oils, in hands, on skin, in a bag on the way out and hanging from a rear-view mirror, and Girl to Girl, a run of short videos about the questions December brings with it: matching pyjamas, regifting, gatekeeping, December money and whether perfume makes a good gift."
+      "Parfum by Kaleki makes its own fragrance blends, and will refill any bottle, designer ones included. For December the line was simple: so they know you’ve arrived. Fragrance for the festive season.",
+      "I did the creative direction. The campaign ran in two halves: a shoot with Keong Kadango covering the whole range, the perfumes, the body mists and the oils, in hands, on skin, in a bag on the way out and hanging from a rear-view mirror, and Girl to Girl, a run of short videos about the questions December brings with it: matching pyjamas, regifting, gatekeeping, December money and whether perfume makes a good gift."
     ],
     link: { to: '/presence/kaleki-this-december', label: 'See the campaign' }
   }
