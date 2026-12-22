@@ -1,6 +1,3 @@
-import SantaHat from './SantaHat';
-import { isChristmas } from '../lib/season';
-
 // The Badge from his master brand kit (02 Logos / No Role Line / Badge (pill)).
 // The brand sheet calls it "a recurring seal". It marks things he has chosen,
 // not things he has made, so it appears only on The Edit and as the sign-off at
@@ -18,10 +15,8 @@ export default function Seal({ className = '', size = 44, title = 'Wongani Siwan
       role="img"
       aria-label={title}
       className={className}
-      style={{ overflow: 'visible' }}
     >
       <path d={BADGE} fill="currentColor" fillRule="evenodd" />
-      {isChristmas() && <SantaHat transform="translate(700 730) rotate(-24) scale(4)" />}
     </svg>
   );
 }

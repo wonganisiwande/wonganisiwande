@@ -138,7 +138,7 @@ export default function Home() {
             transition={{ duration: 1, ease: "easeInOut" }}
             className="fixed inset-0 z-[100] bg-brand-bg flex items-center justify-center"
           >
-            {isChristmas() && <Snow count={32} />}
+            {isChristmas() && <Snow count={32} flying />}
             <motion.div
               initial={{ scale: 0.8, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
@@ -182,7 +182,7 @@ export default function Home() {
       {/* Oversized monogram watermark */}
       <div className="fixed inset-0 -z-10 pointer-events-none flex items-center justify-end overflow-hidden opacity-[0.03]">
         <div className="translate-x-1/4 text-brand-ink">
-          <Logo size={900} festive={false} />
+          <Logo size={900} />
         </div>
       </div>
 

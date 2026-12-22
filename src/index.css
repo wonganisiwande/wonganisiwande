@@ -50,7 +50,6 @@
   --ink: #0A0A0A;     /* Ink */
   --muted: #8A8276;   /* Stone */
   --accent: #B08D57;  /* Champagne */
-  --hat: #7A1E2B;     /* Merlot, Christmas only */
 }
 
 .dark {
@@ -58,7 +57,6 @@
   --ink: #F6F3EE;     /* Bone */
   --muted: #8A8276;   /* Stone reads on both grounds */
   --accent: #B08D57;
-  --hat: #A32638;
 }
 
 @theme {
@@ -127,6 +125,25 @@ html { -webkit-tap-highlight-color: transparent; }
   from { transform: translate3d(0, -10vh, 0) rotate(0deg); }
   to { transform: translate3d(var(--drift), 110vh, 0) rotate(160deg); }
 }
+/* Flakes that fly at the viewer: small in the middle, past your ear by the end. */
+.snowflake-fly {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 160px;
+  height: 160px;
+  margin: -80px 0 0 -80px;
+  color: var(--muted);
+  opacity: 0;
+  animation: snowfly 2.4s cubic-bezier(0.5, 0, 0.9, 0.6) both;
+}
+.dark .snowflake-fly { color: var(--ink); }
+@keyframes snowfly {
+  0% { transform: translate3d(0, 0, 0) scale(0.04) rotate(0deg); opacity: 0; }
+  25% { opacity: 0.6; }
+  75% { opacity: 0.45; }
+  100% { transform: translate3d(var(--x), var(--y), 0) scale(3.2) rotate(110deg); opacity: 0; }
+}
 @media (prefers-reduced-motion: reduce) {
-  .snowflake { display: none; }
+  .snowflake, .snowflake-fly { display: none; }
 }
