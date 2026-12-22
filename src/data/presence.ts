@@ -79,7 +79,7 @@ export const kalekiGallery = [
 
 // Qwithu Villa. Photography Keong Kadango.
 export const qwithuGallery = [
-  '01', '02', '03', '04', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20'
+  'cover', '01', '02', '03', '04', '06', '07b', '08', '09', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20'
 ].map(n => `/media/qwithu/${n}.jpg`);
 
 export const mlkyGallery = [
@@ -226,7 +226,7 @@ export const works: Work[] = [
     title: 'Qwithu Villa',
     category: 'Sightlines',
     kind: 'gallery',
-    hero: '/media/qwithu/01.jpg',
+    hero: '/media/qwithu/cover.jpg',
     roles: 'Qwithu Villa · Photography Keong Kadango',
     verdict: "From the pool to the lights coming on.",
     description: "A day and a night at Qwithu Villa: the pool, the hammocks, the rooms, and the terrace once the lights come on.",
