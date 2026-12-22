@@ -213,7 +213,7 @@ export const works: Work[] = [
     category: 'Sightlines',
     kind: 'gallery',
     hero: '/media/kaleki/03.jpg',
-    roles: 'Kaleki Blends · Campaign · Photography Keong Kadango',
+    roles: 'Kaleki Blends · Creative Direction · Photography Keong Kadango',
     verdict: "So they know you’ve arrived.",
     description: "Fragrance for the festive season. The whole range, the Parfum by Kaleki bottles, the body mists and the oils, in hands, on skin, in a bag on the way out and hanging from a rear-view mirror.",
     size: 'large',
