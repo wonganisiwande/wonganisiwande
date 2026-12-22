@@ -74,7 +74,7 @@ export const denimGallery = [
 // 0443 is the hero and stays out of the grid.
 // Parfum by Kaleki, the December campaign. Photography Keong Kadango.
 export const kalekiGallery = [
-  '01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32', '33', '34'
+  '14', '01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32', '34'
 ].map(n => `/media/kaleki/${n}.jpg`);
 
 // Qwithu Villa. Photography Keong Kadango.
@@ -212,7 +212,7 @@ export const works: Work[] = [
     title: 'Parfum by Kaleki, This December',
     category: 'Sightlines',
     kind: 'gallery',
-    hero: '/media/kaleki/03.jpg',
+    hero: '/media/kaleki/14.jpg',
     roles: 'Parfum by Kaleki · Creative Direction · Photography Keong Kadango',
     verdict: "So they know you’ve arrived.",
     description: "Fragrance for the festive season. The whole range, the perfumes, the body mists and the oils, in hands, on skin, in a bag on the way out and hanging from a rear-view mirror.",

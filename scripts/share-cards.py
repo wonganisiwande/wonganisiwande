@@ -33,7 +33,7 @@ EXP_IMG = {
     'memona-pharmacy': '/media/memona/poster-pharmacist-documentary.jpg',
     'mlky-bar-three-rounds': '/media/home/mlky.jpg',
     'road-to-relief': '/media/home/doctor.jpg',
-    'kaleki-this-december': '/media/kaleki/03.jpg',
+    'kaleki-this-december': '/media/kaleki/14.jpg',
 }
 
 badge = Image.open(BADGE).convert("RGBA"); badge = badge.crop(badge.getbbox())
