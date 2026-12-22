@@ -69,8 +69,19 @@ function WorkModal({ work, onClose }: { work: Work; onClose: () => void }) {
           <p className="text-lg font-light leading-relaxed opacity-80 max-w-2xl mb-10">{work.description}</p>
           <div className="w-16 border-t border-brand-accent/40 mb-12" />
 
-          {work.kind === 'film' ? (
-            <div className="aspect-[9/16] max-h-[80vh] mx-auto overflow-hidden bg-brand-ink/5">
+          {work.kind === 'series' ? (
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+              {work.clips!.map(c => (
+                <figure key={c.src} className="min-w-0">
+                  <div className={`${c.wide ? 'aspect-video' : 'aspect-[9/16]'} overflow-hidden bg-brand-ink/5`}>
+                    <video src={c.src} poster={c.poster} controls playsInline preload="none" className="w-full h-full object-cover" />
+                  </div>
+                  <figcaption className="mt-2 text-[10px] uppercase tracking-[0.2em] opacity-60">{c.title}</figcaption>
+                </figure>
+              ))}
+            </div>
+          ) : work.kind === 'film' ? (
+            <div className={`${work.wide ? 'aspect-video max-w-4xl' : 'aspect-[9/16] max-h-[80vh]'} mx-auto overflow-hidden bg-brand-ink/5`}>
               <video
                 src={work.video}
                 poster={work.poster}
@@ -221,12 +232,12 @@ export default function Presence() {
 
                   <div className="absolute inset-0 bg-brand-ink/40 opacity-0 group-hover:opacity-100 transition-opacity duration-700 flex flex-col justify-end p-8 md:p-12 text-white pointer-events-none">
                     <p className="text-[10px] uppercase tracking-[0.3em] font-semibold mb-2 opacity-70">
-                      {work.kind === 'film' ? 'Play film' : `View gallery · ${work.gallery!.length} photos`}
+                      {work.kind === 'film' ? 'Play film' : work.kind === 'series' ? `Watch the series · ${work.clips!.length} films` : `View gallery · ${work.gallery!.length} photos`}
                     </p>
                     <h3 className="text-3xl md:text-4xl font-serif italic">{work.title}</h3>
                   </div>
 
-                  {work.kind === 'film' && (
+                  {work.kind !== 'gallery' && (
                     <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
                       <div className="w-16 h-16 rounded-full bg-brand-bg/80 backdrop-blur-sm flex items-center justify-center text-brand-ink group-hover:scale-110 transition-transform duration-500">
                         <Play size={20} strokeWidth={1.5} className="translate-x-[1px]" />

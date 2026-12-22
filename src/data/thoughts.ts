@@ -24,7 +24,7 @@ export type Thought = {
   media?: Media[];
   // An external companion to the piece, shown at the very end. Opens in a new
   // tab. Use the clean public URL, never a share link carrying an invite code.
-  outbound?: { href: string; label: string; note?: string };
+  outbound?: { href: string; label: string; note?: string; heading?: string };
   // Presence slug for the gallery this shoot lives in. Only set it when that
   // gallery actually exists, otherwise the link promises something that is not
   // there. Omit and no link is shown.
@@ -420,6 +420,32 @@ export const thoughtItems: Thought[] = [
       { type: 'image', src: '/media/homecoming/blue-09.jpg' },
       { type: 'image', src: '/media/homecoming/navy-09.jpg' }
     ]
+  },
+  {
+    id: 11,
+    slug: 'ahead-of-the-times',
+    published: '2026-12-22',
+    title: "Ahead of the Times: The Homecoming Edition",
+    verdict: "Good pieces, worn again until they stop looking bought and start looking kept.",
+    category: "Reflections",
+    description: "To close out the year I made a small newspaper. Eight pages: the Homecoming lookbook, an opinion on old money, the year in review, the Taste Index and the classifieds.",
+    cover: '/media/aott/page-1.jpg',
+    coverKind: 'magazine',
+    body: [
+      "To close out the year I made a small newspaper called Ahead of the Times. It came out ahead of Homecoming, my third Sunday Soirée lookbook, and I sent a copy to the people who made this year happen, each with a note about where they show up in it.",
+      "Eight pages. The front page announces the lookbook, and page two lays out the four looks and the palette. Page three is an opinion piece, old money has nothing to do with money. Page four is the year in runways, films and lookbooks, page five the Soirée files, and page six the Taste Index, nine Malawian brands and creatives I recommend without hesitation. Page seven is the classifieds (opinions accepted, not necessarily read), and page eight is the year in review.",
+      "img: /media/aott/page-1.jpg | /media/aott/page-2.jpg",
+      "img: /media/aott/page-3.jpg | /media/aott/page-4.jpg",
+      "img: /media/aott/page-5.jpg | /media/aott/page-6.jpg",
+      "img: /media/aott/page-7.jpg | /media/aott/page-8.jpg",
+      "The year in one line, as the paper put it: some people called his style too much. Looking back, it was simply early."
+    ],
+    outbound: {
+      href: '/media/aott/ahead-of-the-times-homecoming-edition.pdf',
+      label: 'Download the print edition (PDF)',
+      note: 'The full eight pages, exactly as printed.',
+      heading: 'The print edition'
+    }
   }
 ];
 

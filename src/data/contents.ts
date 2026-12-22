@@ -19,7 +19,7 @@ export const contents: Entry[] = [
     month: issueMonth(a.published), published: a.published
   })),
   ...works.map(w => ({
-    href: `/presence/${w.slug}`, title: w.title, verdict: w.verdict, kind: w.kind === 'film' ? 'Film' : 'Gallery',
+    href: `/presence/${w.slug}`, title: w.title, verdict: w.verdict, kind: w.kind === 'film' ? 'Film' : w.kind === 'series' ? 'Series' : 'Gallery',
     month: issueMonth(w.published), published: w.published
   }))
 ].sort((a, b) => (a.published < b.published ? 1 : a.published > b.published ? -1 : 0));

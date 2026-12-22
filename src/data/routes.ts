@@ -307,7 +307,9 @@ export function buildRoutes(): Route[] {
           `<p class="text-[10px] uppercase tracking-[0.2em] text-brand-accent mb-6">${esc(w.roles)}</p>`,
           `<p class="font-serif italic text-xl opacity-75 mb-6">${esc(w.verdict)}</p>`,
           `<p class="text-lg font-light leading-relaxed opacity-80 max-w-2xl mb-10">${esc(w.description)}</p>`,
-          w.kind === 'film' && w.video
+          w.kind === 'series' && w.clips
+            ? `<div class="grid grid-cols-2 gap-3">${w.clips.map(c => `<figure><video src="${esc(c.src)}" poster="${esc(c.poster)}" controls playsinline preload="none" class="w-full"></video><figcaption>${esc(c.title)}</figcaption></figure>`).join('')}</div>`
+            : w.kind === 'film' && w.video
             ? `<video src="${esc(w.video)}" poster="${esc(w.poster ?? w.hero)}" controls playsinline preload="none" class="w-full max-w-md mx-auto"></video>`
             : img(w.hero, w.title, 'w-full h-auto mb-6') +
               `<div class="grid grid-cols-2 md:grid-cols-3 gap-3">${(w.gallery ?? []).map((g, i) => img(g, `${w.title}, frame ${i + 1}`)).join('')}</div>`
@@ -317,12 +319,14 @@ export function buildRoutes(): Route[] {
       jsonLd: [
         {
           '@context': 'https://schema.org',
-          '@type': w.kind === 'film' ? 'VideoObject' : 'ImageGallery',
+          '@type': w.kind === 'film' ? 'VideoObject' : w.kind === 'series' ? 'CreativeWorkSeries' : 'ImageGallery',
           name: w.title,
           description: w.description,
           url: abs(path),
           ...(w.kind === 'film'
             ? { thumbnailUrl: abs(w.poster ?? w.hero), contentUrl: abs(w.video ?? ''), uploadDate: w.published }
+            : w.kind === 'series'
+            ? { image: abs(w.hero), hasPart: (w.clips ?? []).map(c => ({ '@type': 'VideoObject', name: c.title, thumbnailUrl: abs(c.poster), contentUrl: abs(c.src), uploadDate: w.published })) }
             : { image: [abs(w.hero), ...(w.gallery ?? []).slice(0, 6).map(abs)] }),
           creator: { '@id': `${SITE}/#person` },
           dateCreated: w.published

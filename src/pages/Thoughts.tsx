@@ -210,7 +210,7 @@ function ArticleReader({ article, onClose }: { article: Thought; onClose: () => 
 
           {article.outbound && (
             <div className="mt-14 md:mt-16 pt-8 border-t border-brand-ink/5">
-              <p className="text-[10px] uppercase tracking-[0.3em] font-semibold opacity-40 mb-5">The board</p>
+              <p className="text-[10px] uppercase tracking-[0.3em] font-semibold opacity-40 mb-5">{article.outbound.heading ?? 'The board'}</p>
               {article.outbound.note && (
                 <p className="text-sm font-light leading-relaxed opacity-50 mb-6 max-w-md">
                   {article.outbound.note}

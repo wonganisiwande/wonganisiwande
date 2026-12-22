@@ -20,10 +20,10 @@ export type Featured = {
 };
 
 export const featured: Featured | null = {
-  id: 'homecoming-lookbook',
+  id: 'ahead-of-the-times',
   kicker: 'Latest',
-  title: 'Sunday Soirée Homecoming Lookbook',
-  blurb: 'Four looks, one wardrobe, and a copy of my paper.',
-  href: '/thoughts/sunday-soiree-homecoming-lookbook',
-  image: '/media/homecoming/cover.jpg'
+  title: 'Ahead of the Times',
+  blurb: 'I made a newspaper to close out the year. All eight pages are here.',
+  href: '/thoughts/ahead-of-the-times',
+  image: '/media/aott/page-1.jpg'
 };

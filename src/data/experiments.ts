@@ -173,5 +173,19 @@ export const archiveItems: Archive[] = [
       detail: "The worn dialysis chair, before any of the numbers.",
       result: "A documentary and a fundraiser promo for a twenty bed unit, both made as a volunteer."
     }
+  },
+  {
+    id: 10,
+    slug: 'kaleki-this-december',
+    published: '2026-12-22',
+    title: "Kaleki Blends: This December",
+    verdict: "So they know you’ve arrived.",
+    category: "Collaborations",
+    description: "A festive fragrance campaign for Kaleki Blends, the Malawian house that makes its own blends and will refill any bottle, designer ones included.",
+    body: [
+      "Kaleki Blends makes its own fragrance blends, and will refill any bottle, designer ones included. For December the line was simple: so they know you’ve arrived. Fragrance for the festive season.",
+      "The campaign ran in two halves. A shoot with Keong Kadango covering the whole range, the Parfum by Kaleki bottles, the body mists and the oils, in hands, on skin, in a bag on the way out and hanging from a rear-view mirror. And Girl to Girl, a run of short videos about the questions December brings with it: matching pyjamas, regifting, gatekeeping, December money and whether perfume makes a good gift."
+    ],
+    link: { to: '/presence/kaleki-this-december', label: 'See the campaign' }
   }
 ];

@@ -2,13 +2,16 @@
 // browser APIs, so the prerender script can import it at build time as well as
 // the page itself.
 
+// One clip in a series (a run of short films under one entry).
+export type Clip = { title: string; src: string; poster: string; wide?: boolean };
+
 export type Work = {
   id: number;
   slug: string;
   published: string;
   title: string;
   category: 'Sightlines' | 'Stories in Motion';
-  kind: 'gallery' | 'film';
+  kind: 'gallery' | 'film' | 'series';
   hero: string;
   roles: string;
   // One line, his opinion. See thoughts.ts.
@@ -18,6 +21,9 @@ export type Work = {
   gallery?: string[];
   video?: string;
   poster?: string;
+  // Landscape film (16:9) rather than the usual 9:16 phone film.
+  wide?: boolean;
+  clips?: Clip[];
 };
 
 // The Amaryllis Residences, thirty frames in shoot order so the set reads like
@@ -66,6 +72,16 @@ export const denimGallery = [
 
 // MLKY Bar, Three Rounds. Episode one of the series, the phase three reveal.
 // 0443 is the hero and stays out of the grid.
+// Kaleki Blends, the December campaign. Photography Keong Kadango.
+export const kalekiGallery = [
+  '01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32', '33', '34'
+].map(n => `/media/kaleki/${n}.jpg`);
+
+// Qwithu Villa. Photography Keong Kadango.
+export const qwithuGallery = [
+  '01', '02', '03', '04', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20'
+].map(n => `/media/qwithu/${n}.jpg`);
+
 export const mlkyGallery = [
   '0389', '0375', '0398', '0472', '0527', '0534', '0543',
   '0561', '0416', '0424', '0447', '0606', '0624'
@@ -188,5 +204,33 @@ export const works: Work[] = [
     roles: 'Memona Pharmacy · Direction / Strategy',
     description: "A short documentary portrait of the pharmacist, one of twelve films in a content system I built for a neighbourhood pharmacy in Blantyre.",
     size: 'medium'
+  },
+  {
+    id: 9,
+    slug: 'kaleki-this-december',
+    published: '2026-12-22',
+    title: 'Kaleki Blends, This December',
+    category: 'Sightlines',
+    kind: 'gallery',
+    hero: '/media/kaleki/03.jpg',
+    roles: 'Kaleki Blends · Campaign · Photography Keong Kadango',
+    verdict: "So they know you’ve arrived.",
+    description: "Fragrance for the festive season. The whole range, the Parfum by Kaleki bottles, the body mists and the oils, in hands, on skin, in a bag on the way out and hanging from a rear-view mirror.",
+    size: 'large',
+    gallery: kalekiGallery
+  },
+  {
+    id: 10,
+    slug: 'qwithu-villa',
+    published: '2026-12-22',
+    title: 'Qwithu Villa',
+    category: 'Sightlines',
+    kind: 'gallery',
+    hero: '/media/qwithu/01.jpg',
+    roles: 'Qwithu Villa · Photography Keong Kadango',
+    verdict: "From the pool to the lights coming on.",
+    description: "A day and a night at Qwithu Villa: the pool, the hammocks, the rooms, and the terrace once the lights come on.",
+    size: 'medium',
+    gallery: qwithuGallery
   }
 ];
