@@ -273,11 +273,11 @@ export const works: Work[] = [
     hero: '/media/film/look-good-feel-good.jpg',
     roles: 'Content Creation',
     verdict: "Making the everyday look intentional.",
-    description: "The content I make as myself. A conversation with Ukuthula Malawi about dressing well and feeling well, and a long lunch by the water at Grounded.",
+    description: "The content I make as myself. A conversation with Ukuthula Malawi about dressing well and feeling well, and a long lunch by the water at Grounded, by House of Tales.",
     size: 'medium',
     clips: [
       { title: 'Look Good, Feel Good · with Ukuthula', src: '/media/film/look-good-feel-good.mp4', poster: '/media/film/look-good-feel-good.jpg' },
-      { title: 'Grounded', src: '/media/film/grounded-vlog.mp4', poster: '/media/film/grounded-vlog.jpg' }
+      { title: 'Grounded · House of Tales', src: '/media/film/grounded-vlog.mp4', poster: '/media/film/grounded-vlog.jpg' }
     ]
   }
 ];
