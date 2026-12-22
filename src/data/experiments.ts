@@ -146,7 +146,8 @@ export const archiveItems: Archive[] = [
     body: [
       "Episode one of a series with MLKY Bar, co-hosted with Tyra Sabadia. Three rounds and three drinks, a mimosa, an Aperol spritz and a coffee martini, made over one afternoon behind the bar, with recipe cards to match.",
       "How it came out mattered as much as the shoot. We sorted one hundred and ninety seven frames into three drops. First, nine frames of hands and glasses where you can’t tell who anyone is. Then the drinks take over, with the two of us out of focus behind them. Then the full reveal: both faces, the build, the tasting, the toast, and the golden hour table at the end. Then the film.",
-      "Holding back means the audience learns one thing at a time. Two people, a bar, three glasses. Then what’s being made. Then who’s making it."
+      "Holding back means the audience learns one thing at a time. Two people, a bar, three glasses. Then what’s being made. Then who’s making it.",
+      "Episode two, MLKY Holidays, followed in December: a Christmas punch bowl, a Don Pedro, and the watermelon martini we promised in episode one. It’s in Presence."
     ],
     three: {
       call: "Release the set in three drops instead of all at once.",

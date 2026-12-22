@@ -232,5 +232,52 @@ export const works: Work[] = [
     description: "A day and a night at Qwithu Villa: the pool, the hammocks, the rooms, and the terrace once the lights come on.",
     size: 'medium',
     gallery: qwithuGallery
+  },
+  {
+    id: 11,
+    slug: 'mlky-holidays',
+    published: '2026-12-22',
+    title: 'MLKY Holidays',
+    category: 'Stories in Motion',
+    kind: 'film',
+    hero: '/media/film/mlky-holidays.jpg',
+    poster: '/media/film/mlky-holidays.jpg',
+    video: '/media/film/mlky-holidays.mp4',
+    roles: 'Series, Episode 02 · with MLKY Bar · Co-host Tyra Sabadia',
+    verdict: "Showing up is the gift.",
+    description: "Episode two of the MLKY Bar series with Tyra Sabadia, and it’s a festive one: a Christmas punch bowl, a Don Pedro for after lunch, and the watermelon martini we promised in episode one.",
+    size: 'medium'
+  },
+  {
+    id: 12,
+    slug: 'tikonze-apapa-cookout',
+    published: '2026-12-22',
+    title: 'The Tikonze Apapa Cookout',
+    category: 'Stories in Motion',
+    kind: 'film',
+    hero: '/media/film/tka-cookout.jpg',
+    poster: '/media/film/tka-cookout.jpg',
+    video: '/media/film/tka-cookout.mp4',
+    roles: 'Tikonze Apapa · Brand Ambassador',
+    verdict: "The apron and the mitts were made at TKA too.",
+    description: "A day at the grill with the Tikonze Apapa team, in kitchen pieces they made themselves.",
+    size: 'medium'
+  },
+  {
+    id: 13,
+    slug: 'on-camera',
+    published: '2026-12-22',
+    title: 'On Camera',
+    category: 'Stories in Motion',
+    kind: 'series',
+    hero: '/media/film/look-good-feel-good.jpg',
+    roles: 'Content Creation',
+    verdict: "Making the everyday look intentional.",
+    description: "The content I make as myself. A conversation with Ukuthula Malawi about dressing well and feeling well, and a long lunch by the water at Grounded.",
+    size: 'medium',
+    clips: [
+      { title: 'Look Good, Feel Good · with Ukuthula', src: '/media/film/look-good-feel-good.mp4', poster: '/media/film/look-good-feel-good.jpg' },
+      { title: 'Grounded', src: '/media/film/grounded-vlog.mp4', poster: '/media/film/grounded-vlog.jpg' }
+    ]
   }
 ];
