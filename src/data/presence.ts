@@ -279,5 +279,20 @@ export const works: Work[] = [
       { title: 'Look Good, Feel Good · with Ukuthula', src: '/media/film/look-good-feel-good.mp4', poster: '/media/film/look-good-feel-good.jpg' },
       { title: 'Grounded · House of Tales', src: '/media/film/grounded-vlog.mp4', poster: '/media/film/grounded-vlog.jpg' }
     ]
+  },
+  {
+    id: 14,
+    slug: 'homecoming-the-film',
+    published: '2026-12-23',
+    title: 'Homecoming, the Film',
+    category: 'Stories in Motion',
+    kind: 'film',
+    hero: '/media/film/homecoming-film.jpg',
+    poster: '/media/film/homecoming-film.jpg',
+    video: '/media/film/homecoming-film.mp4',
+    roles: 'Sunday Soirée · Creative Direction / Styling',
+    verdict: "Four looks and a newspaper.",
+    description: "The Sunday Soirée Homecoming lookbook in motion, at The Palazzo. Blue on Blue, Sunday White, Navy Hour, and Merlot and Cream, all out of one wardrobe.",
+    size: 'medium'
   }
 ];

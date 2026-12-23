@@ -409,6 +409,7 @@ export const thoughtItems: Thought[] = [
       "Shout out to Drip n Pay for some of the pieces, and to Zara for the loafers and the boots."
     ],
     media: [
+      { type: 'video', src: '/media/film/homecoming-film.mp4', poster: '/media/film/homecoming-film.jpg' },
       { type: 'image', src: '/media/homecoming/rest-01.jpg' },
       { type: 'image', src: '/media/homecoming/rest-02.jpg' },
       { type: 'image', src: '/media/homecoming/rest-03.jpg' },
